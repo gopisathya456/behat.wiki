@@ -60,7 +60,8 @@ $ vendor/bin/behat
 
 ## Step5: 
 To create the FeatureContext file
-$ vendor/bin/behat --init
+`$ vendor/bin/behat --init`
+
 +d features - place your *.feature files here
 +d features/bootstrap - place your context classes here
 +f features/bootstrap/FeatureContext.php - place your definitions, transformations and hooks here
