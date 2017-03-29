@@ -1,4 +1,4 @@
-`$ mkdir /Users/gopi/behat`
+`$ mkdir /Users/gopi/behat2`
 
 get the composer
 
