@@ -1,5 +1,7 @@
+## Step1:
 `$ mkdir /Users/gopi/behat2`
 
+## Step2:
 get the composer
 
 `$ curl -sS https://getcomposer.org/installer | php`
@@ -15,6 +17,7 @@ If you encounter issues, try to change the following:
 The OpenSSL library (0.9.8r) used by PHP does not support TLSv1.2 or TLSv1.1.
 If possible you should upgrade OpenSSL to version 1.0.1 or above.
 
+## Step3:
 `$ php composer.phar require behat/behat`
 
 Using version ^3.3 for behat/behat
@@ -49,6 +52,7 @@ behat/behat suggests installing behat/mink-extension (for integration with Mink 
 Writing lock file
 Generating autoload files
 
+## Step4:
 $ vendor/bin/behat
                                                                  
   [Behat\Behat\Context\Exception\ContextNotFoundException]       
