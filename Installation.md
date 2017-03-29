@@ -60,6 +60,7 @@ $ vendor/bin/behat
 
 ## Step5: 
 To create the FeatureContext file
+
 `$ vendor/bin/behat --init`
 
 +d features - place your *.feature files here
