@@ -49,3 +49,8 @@ behat/behat suggests installing behat/mink-extension (for integration with Mink 
 Writing lock file
 Generating autoload files
 
+$ vendor/bin/behat
+                                                                 
+  [Behat\Behat\Context\Exception\ContextNotFoundException]       
+  `FeatureContext` context class not found and can not be used.  
+                                                                
