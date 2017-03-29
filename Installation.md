@@ -1,4 +1,4 @@
-> mkdir /Users/gopi/behat
+`$ mkdir /Users/gopi/behat`
 
 get the composer
 
@@ -15,7 +15,7 @@ If you encounter issues, try to change the following:
 The OpenSSL library (0.9.8r) used by PHP does not support TLSv1.2 or TLSv1.1.
 If possible you should upgrade OpenSSL to version 1.0.1 or above.
 
-`> php composer.phar require behat/behat`
+`$ php composer.phar require behat/behat`
 
 Using version ^3.3 for behat/behat
 ./composer.json has been created
