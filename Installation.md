@@ -73,6 +73,7 @@ To create the FeatureContext file
 Check the installation
 
 `$ vendor/bin/behat -V`
+
 behat 3.3.0
 
                                                                 
