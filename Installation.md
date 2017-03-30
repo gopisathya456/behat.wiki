@@ -69,4 +69,10 @@ To create the FeatureContext file
 +d features/bootstrap - place your context classes here
 +f features/bootstrap/FeatureContext.php - place your definitions, transformations and hooks here
 
+## Step6:
+Check the installation
+
+`$ vendor/bin/behat -V`
+behat 3.3.0
+
                                                                 
