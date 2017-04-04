@@ -4,7 +4,7 @@ Steps are followed from http://docs.behat.org/en/latest/quick_start.html
 `$ mkdir /Users/gopi/behat2`
 
 ## Step2:
-get the composer
+get the composer to manage dependencies
 
 `$ curl -sS https://getcomposer.org/installer | php`
 
@@ -19,7 +19,7 @@ If you encounter issues, try to change the following:
 The OpenSSL library (0.9.8r) used by PHP does not support TLSv1.2 or TLSv1.1.
 If possible you should upgrade OpenSSL to version 1.0.1 or above.
 
-## Step3:
+## Step3: To create composer.json and update the with behat/behat dependency.
 `$ php composer.phar require behat/behat`
 
 Using version ^3.3 for behat/behat
