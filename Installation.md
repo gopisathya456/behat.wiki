@@ -10,7 +10,7 @@ get the composer to manage dependencies
 
 Downloading...
 
-Composer (version 1.4.1) successfully installed to: /Users/gopi/behat2/composer.phar
+Composer (version 1.4.1) successfully installed to: /Users/gopi/behat3/composer.phar
 Use it: php composer.phar
 
 Some settings on your machine may cause stability issues with Composer.
