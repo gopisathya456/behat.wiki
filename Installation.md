@@ -1,7 +1,7 @@
 Steps are followed from http://docs.behat.org/en/latest/quick_start.html
 
 ## Step1:
-`$ mkdir /Users/gopi/behat2`
+`$ mkdir /Users/gopi/behat3`
 
 ## Step2:
 get the composer to manage dependencies
