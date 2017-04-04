@@ -1,6 +1,7 @@
 Steps are followed from http://docs.behat.org/en/latest/quick_start.html
 
-## Step1: Create a directory where you want to write features and install behat files.
+## Step1: 
+Create a directory where you want to write features and install behat files.
 `$ mkdir /Users/gopi/behat3`
 
 ## Step2:
